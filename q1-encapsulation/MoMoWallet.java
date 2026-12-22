@@ -1,6 +1,7 @@
 // Name: Ackah Anthony Yamekeh
 // Student ID: 22472709
 // Question 2: Inheritance
+
 import java.util.Locale;
 
 public class MoMoWallet {
