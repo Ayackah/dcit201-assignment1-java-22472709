@@ -1,4 +1,7 @@
-//ACKAH ANTHONY YAMEKEH-22472709
+// Name: Ackah Anthony Yamekeh
+// Student ID: 22472709
+// Question 2: Inheritance
+
 public class WalletTest {
     public static void main(String[] args) {
         MoMoWallet ama = new MoMoWallet("Ama Mensah", "0241234567", "1234");
