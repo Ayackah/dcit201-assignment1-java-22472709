@@ -1,3 +1,6 @@
+// Name: Ackah Anthony Yamekeh
+// Student ID: 22472709
+// Question 2: Inheritance
 public class VehicleTest {
     public static void main(String[] args) {
         Vehicle[] vehicles = new Vehicle[5];
